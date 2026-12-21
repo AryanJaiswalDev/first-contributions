@@ -1,7 +1,6 @@
 Hello Everyone
 
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
-[Aryan Jaiswal](https://github.com/AryanJaiswalDev) starting my open source contribution journey !
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
 - [Abdellah Sheikh](https://github.com/aaas72)
 - [En1xe](https://github.com/En1xe) - yoo!
@@ -10222,3 +10221,4 @@ Learning to open source
 - [Akul1a](https://github.com)
 -[Tanisha] (https://github.com/tanishachauhan922/first-contributions)
 - [Kushagra Saruparia](https://github.com/kushagra1429) - Hola, kickstarting my open contributions journey!
+- [Aryan Jaiswal](https://github.com/AryanJaiswalDev)
